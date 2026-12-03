@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ntsrestoration.com/sitemap.xml
